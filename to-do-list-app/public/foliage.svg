@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 540" fill="none">
+<defs><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#74C69D"/><stop offset="1" stop-color="#40916C"/></linearGradient><g id="sprig"><path d="M0 400C-4 288 20 167 8 0" stroke="#74C69D" stroke-width="1.6"/><g fill="url(#leaf)"><path d="M5 340C-63 323-94 277-85 240C-25 255 4 295 5 340Z"/><path d="M3 293C74 275 100 232 93 198C43 205 9 250 3 293Z"/><path d="M9 243C-51 222-74 178-67 147C-18 159 10 202 9 243Z"/><path d="M14 196C74 174 93 132 84 102C39 115 14 159 14 196Z"/><path d="M15 145C-35 123-51 87-44 60C-5 73 15 108 15 145Z"/><path d="M13 99C58 77 69 43 61 19C29 31 12 68 13 99Z"/><path d="M9 56C-21 41-25 14-17-8C8 7 13 30 9 56Z"/></g><g stroke="#D8F3DC" stroke-width=".7" opacity=".4"><path d="M5 340-67 261M3 293l74-76M9 243l-60-78M14 196l54-75M15 145-31 78M13 99l36-64"/></g></g></defs>
+<ellipse cx="215" cy="305" rx="180" ry="190" fill="#40916C" opacity=".06"/>
+<use href="#sprig" transform="translate(274 179) rotate(32) scale(.77)" opacity=".35"/>
+<use href="#sprig" transform="translate(79 176) rotate(-31) scale(.8)" opacity=".45"/>
+<use href="#sprig" transform="translate(213 74) rotate(8)" opacity=".9"/>
+<path d="M123 537c14-79 52-140 97-194" stroke="#D8F3DC" stroke-width="1" opacity=".3"/>
+</svg>
