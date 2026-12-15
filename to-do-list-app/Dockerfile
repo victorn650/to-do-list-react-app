@@ -8,6 +8,7 @@ RUN npm run build
 
 # --- Stage 2: Serve the application with Nginx ---
 FROM nginx:stable-alpine
+RUN apk upgrade --no-cache busybox
 # Copy the built static files from Stage 1 to Nginx's public folder
 COPY --from=builder /app/dist /usr/share/nginx/html
 
