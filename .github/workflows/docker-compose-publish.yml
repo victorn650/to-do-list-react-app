@@ -78,6 +78,18 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
+      - name: Build backend image for scanning
+        uses: docker/build-push-action@v7
+        with:
+          context: ./to-do-list-backend
+          file: ./to-do-list-backend/Dockerfile
+          platforms: linux/amd64
+          push: false
+          load: true
+          tags: todo-backend:scan-${{ github.run_id }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
       # -------------------------------------------------------
       # Run Trivy Security Scanner
       # -------------------------------------------------------
@@ -87,6 +99,17 @@ jobs:
         with:
           scan-type: image
           image-ref: todo-frontend:scan-${{ github.run_id }}
+          scanners: vuln
+          format: table
+          severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: '0'
+
+      - name: Scan backend image for vulnerabilities
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: image
+          image-ref: todo-backend:scan-${{ github.run_id }}
           scanners: vuln
           format: table
           severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
